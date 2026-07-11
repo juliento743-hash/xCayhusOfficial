@@ -1,0 +1,6 @@
+{
+  "name": "xCayhus",
+  "description": "Military-grade secure 3D world creation and gaming platform with biometrics, absolute parental control, and family network radar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
